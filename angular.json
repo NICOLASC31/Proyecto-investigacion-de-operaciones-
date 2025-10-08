@@ -16,7 +16,10 @@
       "architect": {
         "build": {
           "builder": "@angular/build:application",
-          "options": {
+          "options": { 
+             
+             
+            
             "browser": "src/main.ts",
             "polyfills": [
               "zone.js"
@@ -30,8 +33,16 @@
               }
             ],
             "styles": [
-              "src/styles.scss"
-            ]
+  "src/styles.scss",
+  "node_modules/bootstrap/dist/css/bootstrap.min.css",
+  "node_modules/admin-lte/dist/css/adminlte.min.css"
+],
+"scripts": [
+  "node_modules/bootstrap/dist/js/bootstrap.bundle.min.js",
+  "node_modules/admin-lte/dist/js/adminlte.min.js"
+]
+
+            
           },
           "configurations": {
             "production": {
@@ -94,5 +105,8 @@
         }
       }
     }
+  },
+  "cli": {
+    "analytics": false
   }
 }
